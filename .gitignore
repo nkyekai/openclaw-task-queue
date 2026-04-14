@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# SSH keys (NEVER commit these)
+*.pem
+id_rsa*
+id_ed25519*
+
+# Task queue state (server-side)
+inbox/
+outbox/
+logs/
+.state/
+
+# Temporary files
+*.tmp
+*.bak
